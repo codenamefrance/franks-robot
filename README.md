@@ -5,4 +5,4 @@ ___
 
 ___
 
-franks-robot is robotics project based on the Open Source ![Sesame Robot Project](https://github.com/dorianborian/sesame-robot), by Dorian Boran.
+franks-robot is robotics project based on the Open Source [Sesame Robot Project](https://github.com/dorianborian/sesame-robot), by Dorian Boran.
